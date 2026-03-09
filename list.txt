@@ -5,3 +5,10 @@ popcorn
 chocolate
 sweets
 cupcakes
+sugar 
+salt 
+cooking oil
+maize flour
+rice
+vegetables
+beans
